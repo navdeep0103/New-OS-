@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Love Desktop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<div class="desktop">
+  <div class="folder" onclick="go('letter.html')">
+    <img src="folder.png"><span>Love Letter</span>
+  </div>
+  <div class="folder" onclick="go('gallery.html')">
+    <img src="folder.png"><span>Gallery</span>
+  </div>
+  <div class="folder" onclick="go('moments.html')">
+    <img src="folder.png"><span>Our Moments</span>
+  </div>
+</div>
+<script>
+function go(page){
+  if(page === 'letter.html'){
+    sessionStorage.setItem('playMusic', 'yes');
+  }
+  location.href = page;
+}
+</script>
+</body>
+</html>
